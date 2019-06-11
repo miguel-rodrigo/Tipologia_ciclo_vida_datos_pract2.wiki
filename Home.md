@@ -13,3 +13,6 @@
 
 \
 * Practica 2.pdf: memoria de la práctica.
+
+# Componentes del grupo
+Miguel Ángel Rodrigo Lisbona.
